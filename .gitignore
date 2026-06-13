@@ -1,0 +1,31 @@
+# MATLAB autosave / build artifacts
+*.asv
+*.m~
+*.mex*
+slprj/
+
+# Data — never commit (privacy + size)
+*.mat
+*.nii
+*.nii.gz
+*.xlsx
+*.csv
+*.log
+
+# Large connectome / model files
+fibers.mat
+fidx.mat
+tree*.mat
+headModel*.mat
+results*.mat
+
+# Patient-derived / subject-specific
+*sub08*
+*sub26*
+*baoli*
+*sti26*
+last_paths.mat
+
+# OS
+.DS_Store
+Thumbs.db
